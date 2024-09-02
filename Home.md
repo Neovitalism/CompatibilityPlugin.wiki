@@ -8,4 +8,4 @@ Currently supported versions are:
 - Mohist 1.20.1
 
 Currently supported plugins are:
-- [BattlePass](https://www.spigotmc.org/resources/1-8-1-20-2-%E2%AD%90-battlepass-%E2%AD%90-unlimited-practical-customizable-quests-%E2%9A%94%EF%B8%8F.63076/) 4.0.9+ - [Wiki](https://github.com/Neovitalism/CompatibilityPlugin/wiki/BattlePass)
+- BattlePass v4.0.9 to v4.1.3 - [Wiki](https://github.com/Neovitalism/CompatibilityPlugin/wiki/BattlePass)
